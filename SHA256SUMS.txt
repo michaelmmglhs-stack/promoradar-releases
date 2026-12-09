@@ -1,1 +1,1 @@
-e1e3a75c313301d03e2b58d9a63b4751e65c3fe1b2100402ce3ba0dfbf72d77b  PromoRadar-0.1.0-alpha.26.apk
+c528e18fe4dad8a0afe318b3a38a58bc210c25605cbdd75af7159879aa8e9863  PromoRadar-0.1.0-alpha.27.apk

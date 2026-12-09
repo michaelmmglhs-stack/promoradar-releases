@@ -1,12 +1,12 @@
 {
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.26",
-    "version_code":  27,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.26/PromoRadar-0.1.0-alpha.26.apk",
-    "apk_sha256":  "E1E3A75C313301D03E2B58D9A63B4751E65C3FE1B2100402CE3BA0DFBF72D77B",
+    "version_name":  "0.1.0-alpha.27",
+    "version_code":  28,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.27/PromoRadar-0.1.0-alpha.27.apk",
+    "apk_sha256":  "C528E18FE4DAD8A0AFE318B3A38A58BC210C25605CBDD75AF7159879AA8E9863",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 26 (v0.1.0-alpha.26+27): Fluxo guiado em português para permissão de instalação de atualizações com retomada automática sem redownload, endurecimento do download e parsing do atualizador (HTTPS por salto, reintentos, staging seguro e diagnóstico), versão canônica de telemetria em runtime e otimização de desempenho do interpretador local com equivalência semântica preservada.",
-    "published_at":  "2026-12-05T23:41:37Z",
+    "release_notes":  "PromoRadar Alpha 27 (v0.1.0-alpha.27+28): Catálogo Inteligente 2.0 com 22 departamentos comerciais + Outros, 86 subcategorias e 332 tipos de produtos, filtros dinâmicos com campos condicionais e seleção múltipla (OU/E), classificação em 3 níveis (confirmada/possível/incompatível), melhorias na separação de peças/consumíveis e migração automática das regras antigas.",
+    "published_at":  "2026-12-09T02:22:01Z",
     "mandatory":  false
 }
