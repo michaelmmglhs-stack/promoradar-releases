@@ -1,12 +1,12 @@
-{
+﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.27",
-    "version_code":  28,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.27/PromoRadar-0.1.0-alpha.27.apk",
-    "apk_sha256":  "C528E18FE4DAD8A0AFE318B3A38A58BC210C25605CBDD75AF7159879AA8E9863",
+    "version_name":  "0.1.0-alpha.32",
+    "version_code":  33,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.32/PromoRadar-0.1.0-alpha.32.apk",
+    "apk_sha256":  "6FEC0F4FF9549EED9AECF5341413AE29966D1C2496E8F6A13251F871E345357B",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 27 (v0.1.0-alpha.27+28): Catálogo Inteligente 2.0 com 22 departamentos comerciais + Outros, 86 subcategorias e 332 tipos de produtos, filtros dinâmicos com campos condicionais e seleção múltipla (OU/E), classificação em 3 níveis (confirmada/possível/incompatível), melhorias na separação de peças/consumíveis e migração automática das regras antigas.",
-    "published_at":  "2026-12-09T02:22:01Z",
+    "release_notes":  "PromoRadar Alpha 32 (v0.1.0-alpha.32+33): Vision multi-imagem (ate 8 imagens), multi-objeto offline por ROI, suporte a HEIC e preparacao local ate 48MB-\u003e12MB, correcao do seletor de galeria e lotes mistos.",
+    "published_at":  "2026-12-24T15:02:58Z",
     "mandatory":  false
 }
