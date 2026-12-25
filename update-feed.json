@@ -1,12 +1,12 @@
 ﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.32",
-    "version_code":  33,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.32/PromoRadar-0.1.0-alpha.32.apk",
-    "apk_sha256":  "6FEC0F4FF9549EED9AECF5341413AE29966D1C2496E8F6A13251F871E345357B",
+    "version_name":  "0.1.0-alpha.33",
+    "version_code":  34,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.33/PromoRadar-0.1.0-alpha.33.apk",
+    "apk_sha256":  "DA9A605160EB245764FB327AE108D7459C21E3A729C2AA736230399ADA4683D6",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 32 (v0.1.0-alpha.32+33): Vision multi-imagem (ate 8 imagens), multi-objeto offline por ROI, suporte a HEIC e preparacao local ate 48MB-\u003e12MB, correcao do seletor de galeria e lotes mistos.",
-    "published_at":  "2026-12-24T15:02:58Z",
+    "release_notes":  "PromoRadar Alpha 33 (v0.1.0-alpha.33+34): alinhamento de caixas no BoxFit.contain, eliminacao de falso positivo Pneus por rotulo ambiguo e coerencia em evidencias insuficientes.",
+    "published_at":  "2026-12-25T01:14:51Z",
     "mandatory":  false
 }
