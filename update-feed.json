@@ -1,12 +1,12 @@
 ﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.37",
-    "version_code":  38,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.37/PromoRadar-0.1.0-alpha.37-arm64-v8a.apk",
-    "apk_sha256":  "EFEEEDF6B8EDC343B8A3FBB68BE0B35D1C2DB0755B9BCDD6AD1B1C130272E022",
+    "version_name":  "0.1.0-alpha.38",
+    "version_code":  39,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.38/PromoRadar-0.1.0-alpha.38-arm64-v8a.apk",
+    "apk_sha256":  "6FAD0BD389D6B94DE243716E0EF1D962AD503F78EBC24CD83BD9CAA2E8F1E36E",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 37 (0.1.0-alpha.37+38): Ajuda contextual (?) com limites reais e estado no aparelho em Diagnóstico/Perfil, Explorar, Criar Pesquisa, Vision e Radar Ativo. Integrações automáticas de lojas seguem pendentes de OAuth/configuração externa.",
-    "published_at":  "2026-12-25T17:26:42Z",
+    "release_notes":  "PromoRadar Alpha 38 (0.1.0-alpha.38+39): Ajuda contextual (?) ampliada para todo o app (Inicio, Radar, Explorar, Projetos e Assistente, Inventario e Comparador, Perfil, Preferencias de Alerta, Privacidade/Painel Alpha, Vision e Radar Ativo) com estado real e limites no aparelho. Links assistidos e importacao local seguem ativos; buscas automaticas em lojas seguem pendentes de OAuth/configuracao externa.",
+    "published_at":  "2026-12-25T18:45:00Z",
     "mandatory":  false
 }
