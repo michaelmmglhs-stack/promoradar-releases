@@ -1,12 +1,12 @@
 ﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.34",
-    "version_code":  35,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.34/PromoRadar-0.1.0-alpha.34.apk",
-    "apk_sha256":  "58B993CBCE21ED664BDF8623E8108FC77075F91A06916D2B0003775A01DE3243",
+    "version_name":  "0.1.0-alpha.36",
+    "version_code":  37,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.36/PromoRadar-0.1.0-alpha.36-arm64-v8a.apk",
+    "apk_sha256":  "741C8379E4DCE0D0CC981392AE4382A646C1297DC542DA193D0A0FA93FDFC139",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 34 (0.1.0-alpha.34+35): Vision em camadas sem falso positivo de Pneus, Radar Ativo assistido com Google / Google Shopping e compartilhamento visual opcional sob aviso de privacidade.",
-    "published_at":  "2026-12-25T05:24:42Z",
+    "release_notes":  "PromoRadar Alpha 36 (0.1.0-alpha.36+37): Radar Ativo com links assistidos para 14 fontes/lojas brasileiras, proteção de tokens via Android Keystore (AES-256-GCM) e adapters Mercado Livre/AliExpress preparados. Buscas automáticas reais seguem pendentes de OAuth/aprovação externa.",
+    "published_at":  "2026-12-25T15:27:36Z",
     "mandatory":  false
 }
