@@ -1,12 +1,12 @@
 ﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.33",
-    "version_code":  34,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.33/PromoRadar-0.1.0-alpha.33.apk",
-    "apk_sha256":  "DA9A605160EB245764FB327AE108D7459C21E3A729C2AA736230399ADA4683D6",
+    "version_name":  "0.1.0-alpha.34",
+    "version_code":  35,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.34/PromoRadar-0.1.0-alpha.34.apk",
+    "apk_sha256":  "58B993CBCE21ED664BDF8623E8108FC77075F91A06916D2B0003775A01DE3243",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 33 (v0.1.0-alpha.33+34): alinhamento de caixas no BoxFit.contain, eliminacao de falso positivo Pneus por rotulo ambiguo e coerencia em evidencias insuficientes.",
-    "published_at":  "2026-12-25T01:14:51Z",
+    "release_notes":  "PromoRadar Alpha 34 (0.1.0-alpha.34+35): Vision em camadas sem falso positivo de Pneus, Radar Ativo assistido com Google / Google Shopping e compartilhamento visual opcional sob aviso de privacidade.",
+    "published_at":  "2026-12-25T05:24:42Z",
     "mandatory":  false
 }
