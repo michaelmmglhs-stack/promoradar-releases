@@ -1,12 +1,12 @@
 ﻿{
     "app_id":  "com.promoradar.promoradar",
     "channel":  "alpha",
-    "version_name":  "0.1.0-alpha.36",
-    "version_code":  37,
-    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.36/PromoRadar-0.1.0-alpha.36-arm64-v8a.apk",
-    "apk_sha256":  "741C8379E4DCE0D0CC981392AE4382A646C1297DC542DA193D0A0FA93FDFC139",
+    "version_name":  "0.1.0-alpha.37",
+    "version_code":  38,
+    "apk_url":  "https://github.com/michaelmmglhs-stack/promoradar-releases/releases/download/v0.1.0-alpha.37/PromoRadar-0.1.0-alpha.37-arm64-v8a.apk",
+    "apk_sha256":  "EFEEEDF6B8EDC343B8A3FBB68BE0B35D1C2DB0755B9BCDD6AD1B1C130272E022",
     "certificate_sha256":  "fbb977a6530aecf6705efc77bfb5a551118df16159c03d1d5f05a6f02e0f51e2",
-    "release_notes":  "PromoRadar Alpha 36 (0.1.0-alpha.36+37): Radar Ativo com links assistidos para 14 fontes/lojas brasileiras, proteção de tokens via Android Keystore (AES-256-GCM) e adapters Mercado Livre/AliExpress preparados. Buscas automáticas reais seguem pendentes de OAuth/aprovação externa.",
-    "published_at":  "2026-12-25T15:27:36Z",
+    "release_notes":  "PromoRadar Alpha 37 (0.1.0-alpha.37+38): Ajuda contextual (?) com limites reais e estado no aparelho em Diagnóstico/Perfil, Explorar, Criar Pesquisa, Vision e Radar Ativo. Integrações automáticas de lojas seguem pendentes de OAuth/configuração externa.",
+    "published_at":  "2026-12-25T17:26:42Z",
     "mandatory":  false
 }
